@@ -1,0 +1,139 @@
+/* ================= Contact Us Section ================= */
+.contact-us {
+    padding: 80px 0;
+    background: #f5f8ff;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+.contact-header h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0a3cff;
+    margin-bottom: 15px;
+}
+
+.contact-header p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+/* Contact Grid */
+.contact-details-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* Contact Card */
+.contact-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    flex: 1 1 400px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 50px rgba(0, 95, 255, 0.15);
+}
+
+.contact-card h3 {
+    font-size: 24px;
+    color: #0a3cff;
+    margin-bottom: 15px;
+}
+
+/* Contact Info */
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info ul li {
+    margin-bottom: 25px;
+}
+
+.contact-info strong {
+    display: block;
+    font-weight: 600;
+    color: #0a3cff;
+    margin-bottom: 5px;
+}
+
+.contact-info p {
+    margin: 0;
+    color: #555;
+}
+
+.contact-info a {
+    color: #0a3cff;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Form */
+.contact-form form input,
+.contact-form form textarea {
+    width: 100%;
+    padding: 3px 18px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form form input:focus,
+.contact-form form textarea:focus {
+    border-color: #0a3cff;
+    box-shadow: 0 0 8px rgba(10, 60, 255, 0.2);
+}
+
+.contact-form form textarea {
+    min-height: 70px;
+    resize: none;
+}
+
+.contact-form .btn {
+    background: linear-gradient(135deg, #0a3cff, #00bfa6);
+    color: #fff;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form .btn:hover {
+    background: linear-gradient(135deg, #0046d6, #00d1b8);
+    transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .contact-details-grid {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .contact-header h2 {
+        font-size: 28px;
+    }
+
+    .contact-header p {
+        font-size: 16px;
+    }
+}
