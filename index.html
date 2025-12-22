@@ -17,12 +17,14 @@
     <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
 
-
     <!-- AOS -->
     <link href="assets/vendor/aos/aos.css" rel="stylesheet">
 
     <!-- Main CSS -->
     <link href="assets/css/style.css" rel="stylesheet">
+    
+    <!-- Slider CSS -->
+    <link href="assets/css/slider.css" rel="stylesheet">
 </head>
 
 <body>
@@ -65,12 +67,16 @@
     <section class="hero-slider">
 
         <div class="hero-slide active"
-            style="background-image:url('https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1920');">
+             style="background-image:url('https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1920');">
             <div class="overlay">
                 <div class="container">
-                    <h1>Connecting Pune’s Digital Future</h1>
-                    <p>IP-1 certified dark fiber infrastructure powering reliable connectivity</p>
-                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                    <h1>Pune’s Largest Dark Fiber Network</h1>
+                    <p>Over 2,500 km of dedicated fiber routes across the city.</p>
+                    <a href="contact.html" class="btn " 
+                       style="background: linear-gradient(90deg, var(--primary), var(--secondary));
+                              color: white;">
+                        Contact Us
+                    </a>
                 </div>
             </div>
         </div>
@@ -80,9 +86,13 @@
             style="background-image:url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920&q=80');">
             <div class="overlay">
                 <div class="container">
-                    <h1>2500+ KM Fiber Network</h1>
-                    <p>One of Pune’s largest aerial dark fiber networks</p>
-                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                    <h1>Reliable Fiber Infrastructure for ISPs</h1>
+                    <p>Built to support high-speed, uninterrupted internet services.</p>
+                    <a href="contact.html" class="btn" 
+                       style="background: linear-gradient(90deg, var(--primary), var(--secondary));
+                              color: white;">
+                        Contact Us
+                    </a>                
                 </div>
             </div>
         </div>
@@ -91,9 +101,28 @@
             style="background-image:url('https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=1920&q=80');">
             <div class="overlay">
                 <div class="container">
-                    <h1>Reliable. Scalable. Future-Ready.</h1>
-                    <p>End-to-end OFC rollout and maintenance solutions</p>
-                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                    <h1>Trusted IP-1 Fiber Partner</h1>
+                    <p>Working with leading ISPs and telecom operators in Pune.</p>
+                    <a href="contact.html" class="btn" 
+                       style="background: linear-gradient(90deg, var(--primary), var(--secondary));
+                              color: white;">
+                        Contact Us
+                    </a>                
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-slide"
+            style="background-image:url('https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=1920&q=80');">
+            <div class="overlay">
+                <div class="container">
+                    <h1>Strong Network. Easy Expansion</h1>
+                    <p>Scalable dark fiber solutions to grow your business faster.</p>
+                    <a href="contact.html" class="btn" 
+                       style="background: linear-gradient(90deg, var(--primary), var(--secondary));
+                              color: white;">
+                        Contact Us
+                    </a>                
                 </div>
             </div>
         </div>
@@ -103,21 +132,23 @@
             <span class="pagination-dot active" data-slide="0"></span>
             <span class="pagination-dot" data-slide="1"></span>
             <span class="pagination-dot" data-slide="2"></span>
+            <span class="pagination-dot" data-slide="3"></span>
         </div>
 
     </section>
 
     
     <!-- ================= HERO DETAILS ================= -->
-    <section class="hero‑details">
-        <div class="hero‑details__content">
-          <h1 class="hero‑details__title">
-            Connecting Pune's Digital Future: Premier IP‑1 Dark Fiber Solutions
-          </h1>
-          <p class="hero‑details__subtitle">
-            The trusted infrastructure partner empowering ISPs with the largest, strongest,
-            and most resilient fiber network across the Pune Metropolitan Region.
-          </p>
+    <section class="hero-details">
+        <div class="container">
+            <div class="hero-details__content">
+            <h2 class="hero-details__title mb-4">
+                Connecting Pune’s Digital Future: Premier IP-1 Dark Fiber Solutions
+            </h2>
+            <p class="hero-details__subtitle">
+                Led by Directors <strong>Mr. Rajesh (Ganesh) Ghosh</strong> and <strong>Mrs. Veena Rajesh Ghosh</strong>, Darshan Teleinfra Pvt Ltd is the trusted infrastructure partner empowering ISPs with the largest, strongest, and most resilient fiber network across the Pune Metropolitan Region.
+            </p>
+            </div>
         </div>
     </section>
 
@@ -171,11 +202,12 @@
         </div>
     </section>
       
-      
-
-      
     <!-- ================= FIBER NETWORK SECTION ================= -->
     <section class="network-strengths">
+        <!-- Subtle 3D Geometric Shapes -->
+        <div class="shape-3d shape-1"></div>
+        <div class="shape-3d shape-2"></div>
+        <div class="shape-3d shape-3"></div>
         <div class="container">
       
           <div class="section-header">
@@ -227,15 +259,13 @@
       
           </div>
         </div>
-      </section>
+    </section>
       
-      
-
     <!-- ================= SERVICES ================= -->
     <section class="services" id="services" >
         <div class="container">
 
-            <div class="section-title">
+            <div class="section-header">
                 <span class="future-tag">Our Core Services</span>
                 <h2>Our Core Services</h2>
             </div>
@@ -343,8 +373,6 @@
         </div>
     </section>
 
-
-
     <!-- ================= WHY CHOOSE US ================= -->
     <section class="why-partner">
         <div class="container">
@@ -353,6 +381,9 @@
             <!-- Left Content -->
             <div class="why-content">
                 <span class="future-tag">Why Partner with Darshan Teleinfra?</span>
+                <div class="section-header mb-2">
+                    <h2  style="text-align: start !important;">Why Darshan Teleinfra?</h2>
+                </div>
               <p>
                 We provide ISPs and enterprises with unmatched fiber infrastructure,
                 operational excellence, and a future-ready network built for scale.
@@ -401,11 +432,8 @@
             </div>
           </div>
         </div>
-      </section>
+    </section>
       
-
-
-
     <!-- ================= TESTIMONIALS SLIDER ================= -->
     <section class="testimonials-slider">
         <div class="container">
@@ -491,9 +519,6 @@
 
         </div>
     </section>
-
-
-
 
     <!-- ================= CTA ================= -->
     <section class="cta">

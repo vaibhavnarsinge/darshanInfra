@@ -45,45 +45,111 @@
 }
 
 .contact-card h3 {
-    font-size: 24px;
+    font-size: 26px;
+    font-weight: 700;
     color: #0a3cff;
-    margin-bottom: 15px;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.contact-card h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(135deg, #0a3cff, #00bfa6);
+    border-radius: 2px;
 }
 
 /* Contact Info */
 .contact-info ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
 .contact-info ul li {
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
-.contact-info strong {
+.contact-info ul li:last-child {
+    margin-bottom: 0;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* .contact-item:hover {
+    transform: translateX(5px);
+} */
+
+.contact-icon {
+    width: 35px;
+    height: 35px;
+    background: linear-gradient(135deg, #0a3cff, #00bfa6);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(10, 60, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-item:hover .contact-icon {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(10, 60, 255, 0.3);
+}
+
+.contact-icon i {
+    font-size: 17px;
+    color: #ffffff;
+}
+
+.contact-content {
+    flex: 1;
+}
+
+.contact-content strong {
     display: block;
     font-weight: 600;
+    font-size: 16px;
     color: #0a3cff;
-    margin-bottom: 5px;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
 }
 
-.contact-info p {
+.contact-content p {
     margin: 0;
     color: #555;
+    font-size: 15px;
+    line-height: 1.8;
 }
 
-.contact-info a {
+.contact-content a {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    display: inline-block;
+}
+
+.contact-content a:hover {
     color: #0a3cff;
     text-decoration: none;
 }
 
-.contact-info a:hover {
-    text-decoration: underline;
-}
-
 /* Form */
 .contact-form form input,
-.contact-form form textarea {
+.contact-form form textarea,
+.contact-form form select {
     width: 100%;
     padding: 3px 18px;
     margin-bottom: 20px;
@@ -95,7 +161,8 @@
 }
 
 .contact-form form input:focus,
-.contact-form form textarea:focus {
+.contact-form form textarea:focus,
+.contact-form form select:focus {
     border-color: #0a3cff;
     box-shadow: 0 0 8px rgba(10, 60, 255, 0.2);
 }
@@ -103,6 +170,30 @@
 .contact-form form textarea {
     min-height: 70px;
     resize: none;
+}
+
+/* Placeholder styling */
+.contact-form form input::placeholder,
+.contact-form form textarea::placeholder {
+    font-size: 12px;
+    color: #999;
+}
+
+/* Select dropdown styling - smaller font for default option */
+.contact-form form select {
+    font-size: 12px;
+    color: #999;
+}
+
+.contact-form form select option {
+    font-size: 12px;
+    color: #333;
+}
+
+/* When a real option is selected, make it larger and darker */
+.contact-form form select.has-selection {
+    font-size: 16px;
+    color: #333;
 }
 
 .contact-form .btn {

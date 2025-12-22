@@ -51,8 +51,8 @@
                     </li>
 
                     <li><a href="blog.html">Blog</a></li>
-                    <li><a href="about.html" class="active">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
                 </ul>
             </nav>
 
@@ -75,30 +75,67 @@
         </div>
     </section>
 
+    <!-- ================= ABOUT COMPANY ================= -->
+    <section class="about-company section-padding">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Get In Touch with Darshan Teleinfra Pvt Ltd</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="about-company-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="about-company-content">
+                            <p>
+                                We are ready to assist you with inquiries regarding our dark fiber services, network partnerships, and general corporate information. Connect with Pune's most reliable IP-1 Dark Fiber Service Provider today.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="contact-us section-padding">
         <div class="container">
-            <!-- Header -->
-            <div class="contact-header text-center" data-aos="fade-up">
-                <!-- <h2>📞 Get In Touch with Darshan Teleinfra Pvt Ltd</h2> -->
-                <p>
-                    We are ready to assist you with inquiries regarding our dark fiber services, network partnerships, and general corporate information. Connect with Pune's most reliable IP-1 Dark Fiber Service Provider today.
-                </p>
-            </div>
             <div class="contact-details-grid" data-aos="fade-up" data-aos-delay="100">
                 <div class="contact-card contact-info mb-0">
                     <h3>Corporate Office & Correspondence</h3>
                     <ul>
                         <li>
-                            <strong> <i class="bi bi-geo-alt-fill"></i> Address:</strong>
-                            <p class="ps-3"><span>C/O Ganesh Ghosh</span><br><span>118/6 Shivdarshan Parvati</span><br><span>Pune 411009</span></p>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <strong>Address</strong>
+                                    <p>C/O Ganesh Ghosh<br>118/6 Shivdarshan Parvati<br>Pune 411009</p>
+                                </div>
+                            </div>
                         </li>
                         <li>
-                            <strong> <i class="bi bi-envelope-fill"></i> General Email:</strong>
-                            <p class="ps-3"><a href="mailto:DARSHANTELEINFRA@GMAIL.COM" style="text-transform: lowercase;">DARSHANTELEINFRA@GMAIL.COM</a></p>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="bi bi-envelope-fill"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <strong>General Email</strong>
+                                    <p><a href="mailto:DARSHANTELEINFRA@GMAIL.COM">darshanteleinfra@gmail.com</a></p>
+                                </div>
+                            </div>
                         </li>
                         <li>
-                            <strong> <i class="bi bi-phone-fill"></i> Phone:</strong>
-                            <p class="ps-3"><a href="tel:+919156945145">+91 9156945145</a> / <a href="tel:+919922864556">9922864556</a></p>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="bi bi-phone-fill"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <strong>Phone</strong>
+                                    <p>
+                                        <a href="tel:+919156945145">+91 9156945145</a><br>
+                                        <a href="tel:+919922864556">+91 9922864556</a>
+                                    </p>
+                                </div>
+                            </div>
                         </li>
                     </ul>
                 </div>
@@ -107,10 +144,60 @@
                 <div class="contact-card contact-form">
                     <h3>Send Us a Message</h3>
                     <form>
-                        <input type="text" placeholder="Your Name" required>
-                        <input type="email" placeholder="Email" required>
-                        <textarea placeholder="Message" rows="2" required></textarea>
-                        <button class="btn">Submit</button>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="text" placeholder="First Name" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" placeholder="Last Name" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="email" placeholder="Email" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" placeholder="Mobile Number" class="form-control" required>
+                            </div>
+                        </div>  
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="text" placeholder="Company Name" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <select name="" id="" class="form-control">
+                                    <option value="">Select Services</option>
+                                    <option value="Dark Fiber Leasing">Dark Fiber Leasing</option>
+                                    <option value="OFC Roll-out">OFC Roll-out</option>
+                                    <option value="Network Maintenance">Network Maintenance</option>
+                                    <option value="Custom Routes">Custom Routes</option>
+                                </select>
+                            </div>
+                        </div>  
+                        <div class="row">
+                            <div class="col-md-12">
+                                <textarea placeholder="Message" rows="2" class="form-control" required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="row">  
+                            <div class="col-md-1" style="display: flex; align-items: center;">
+                                <input type="checkbox" style="height: 20px; margin: 0;" id="exampleCheck1" 
+                                       required >
+                            </div>
+                            <div class="col-md-11">
+                                <label class="form-check-label " style="font-size: 14px;" for="exampleCheck1" >
+                                    I Accept & Agree the Terms and Conditions to receive any communication through various channels like - SMS, email, RCS and so on. 
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-12">
+                                <button class="btn form-control">Submit</button>
+                            </div>
+                        </div>
+                       
                     </form>
                 </div>
             </div>
@@ -260,6 +347,24 @@
                 });
             }
         });
+
+        // Handle select dropdown styling
+        const selectElement = document.querySelector('.contact-form select');
+        if (selectElement) {
+            // Check initial state
+            if (selectElement.value !== '') {
+                selectElement.classList.add('has-selection');
+            }
+            
+            // Handle change event
+            selectElement.addEventListener('change', function() {
+                if (this.value !== '') {
+                    this.classList.add('has-selection');
+                } else {
+                    this.classList.remove('has-selection');
+                }
+            });
+        }
     </script>
 
     <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
